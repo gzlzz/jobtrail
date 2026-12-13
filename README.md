@@ -73,8 +73,5 @@ Abre http://localhost:3000.
 - **Monorepo con npm workspaces**: la app web y la extensión comparten el mismo esquema y tipos sin publicar paquetes.
 - **Tabla `StatusEvent`**: en lugar de guardar solo la fase actual, se registra cada cambio. Así las estadísticas (tasa de respuesta, tiempos) salen de datos reales.
 
-## Roadmap
-Ver [ROADMAP.md](ROADMAP.md).
-
 ## Autor
 **Mario González** · [GitHub](https://github.com/gzlzz)
